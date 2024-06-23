@@ -1,12 +1,9 @@
 ---
 
-## Additional Resources
+*Happy coding!*
 
-- [Project Documentation](../Home)
-- [Issue Tracker](../issues)
-- [Contributing Guidelines](../CONTRIBUTING.md)
+_If you have found these tools useful, consider starring the repository and sharing it with your colleagues._
 
+**Explore. Learn. Innovate.**
 
 ---
-
-© 2024 [Your Project Name]. All rights reserved.
