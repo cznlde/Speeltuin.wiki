@@ -11,3 +11,4 @@
 ## Development Tools
 
 - [Proxyman](https://proxyman.io): Proxyman is a high-performance, native macOS app, which enables developers to view HTTP/HTTPS requests from apps and domains. It's a useful tool for debugging network requests and responses.
+- [Postman](https://www.postman.com): Postman is a collaboration platform for API development. It simplifies each step of building an API and streamlines collaboration so you can create better APIs faster.
