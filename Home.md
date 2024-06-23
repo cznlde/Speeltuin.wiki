@@ -1,5 +1,5 @@
-# Nuttige sites en apps
+# Useful Sites and Apps
 
-## Converters en Generators
+## Converters and Generators
 
 - [Quicktype](https://app.quicktype.io): Convert JSON into gorgeous, typesafe code in any language.
